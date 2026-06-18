@@ -16,6 +16,10 @@
       "rev": "bcc1bf327b98042e6a77a9637cd465cbceca2679",
       "src": "https://github.com/ms-jpq/coq_nvim"
     },
+    "easy-dotnet.nvim": {
+      "rev": "44a8fe48a4e768db71e78f01380338775768f980",
+      "src": "https://github.com/GustavEikaas/easy-dotnet.nvim"
+    },
     "git.nvim": {
       "rev": "5fa32300a887e31e6a8d9df215817df48e8c0eee",
       "src": "https://github.com/wsdjeg/git.nvim"

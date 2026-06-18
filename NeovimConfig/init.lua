@@ -8,6 +8,7 @@ vim.pack.add{
 	{ src = 'https://github.com/nvim-telescope/telescope.nvim' },
 	{ src = 'https://github.com/seblyng/roslyn.nvim' },
 	{ src = 'https://github.com/folke/snacks.nvim' },
+	{ src = 'https://github.com/GustavEikaas/easy-dotnet.nvim' },
 }
 
 require('requirements')
@@ -20,3 +21,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
 	vim.lsp.completion.enable(true, client.id, ev.buf, {autotrigger = true})
 end
 })
+
+--Commandsthat ensures neovim stays within industry standards
+vim.cmd('set shiftwidth=4')
+vim.cmd('set tabstop=4')
