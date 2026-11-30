@@ -12,8 +12,7 @@ vim.pack.add
 vim.pack.add
 {
 	{ src = 'https://github.com/nvim-orgmode/orgmode' },
-	{ src = 'https://github.com/wsdjeg/git.nvim' },
-	{ src = 'https://github.com/tanvirtin/vgit.nvim' },
+	{ src = 'https://github.com/lewis6991/gitsigns.nvim' },
 	{ src = 'https://github.com/Civitasv/cmake-tools.nvim' }
 
 }
@@ -29,7 +28,7 @@ vim.pack.add {
 	{ src = 'https://github.com/saghen/blink.lib' },
 	{ src = 'https://github.com/rafamadriz/friendly-snippets' },
 	{ src = 'https://github.com/L3MON4D3/LuaSnip' },
-	{ src = 'https://github.com/neovim/nvim-lspconfig' }
+	{ src = 'https://github.com/neovim/nvim-lspconfig' },
 }
 
 --DAP Plugins
@@ -44,18 +43,17 @@ vim.pack.add{
 vim.pack.add
 {
 	{ src = 'https://github.com/code-biscuits/nvim-biscuits' },
-	{ src = 'https://github.com/dstein64/vim-startuptime' }
+	{ src = 'https://github.com/dstein64/vim-startuptime' },
+	{ src = 'https://github.com/mluders/comfy-line-numbers.nvim' }
 }
 
 --Rice (make things look pretty!!!!)
 vim.pack.add{
-	{ src = 'https://github.com/nvimdev/dashboard-nvim' },
-	{ src = 'https://github.com/dstein64/vim-startuptime' },
 	{ src = 'https://github.com/mikesmithgh/borderline.nvim' },
 	{ src = 'https://github.com/sphamba/smear-cursor.nvim' },
 	{ src = 'https://github.com/xzbdmw/colorful-menu.nvim' }
 
 }
 
-require('requirements')
 require('properties')
+require('requirements')
