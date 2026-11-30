@@ -1,27 +1,61 @@
-vim.pack.add{
-	{ src = 'https://github.com/neovim/nvim-lspconfig' },
-	{ src = 'https://github.com/sphamba/smear-cursor.nvim' },
-	{ src = 'https://github.com/wsdjeg/git.nvim' },
-	{ src = 'https://github.com/tanvirtin/vgit.nvim' },
+--Architectural/Essentials
+vim.pack.add
+{
 	{ src = 'https://github.com/nvim-lua/plenary.nvim' },
 	{ src = 'https://github.com/nvim-tree/nvim-web-devicons' },
 	{ src = 'https://github.com/nvim-telescope/telescope.nvim' },
-	{ src = 'https://github.com/seblyng/roslyn.nvim' },
-	{ src = 'https://github.com/folke/snacks.nvim' },
-	{ src = 'https://github.com/GustavEikaas/easy-dotnet.nvim' },
+	{ src = 'https://github.com/nvim-treesitter/nvim-treesitter' }
+
+}
+
+--Integrations
+vim.pack.add
+{
+	{ src = 'https://github.com/nvim-orgmode/orgmode' },
+	{ src = 'https://github.com/wsdjeg/git.nvim' },
+	{ src = 'https://github.com/tanvirtin/vgit.nvim' },
+	{ src = 'https://github.com/Civitasv/cmake-tools.nvim' }
+
+}
+
+--Mason
+vim.pack.add {
+	{ src = 'https://github.com/mason-org/mason.nvim' },
+	{ src = 'https://github.com/mason-org/mason-lspconfig.nvim' }
+}
+--LSP Plugins
+vim.pack.add {
+	{ src = 'https://github.com/Saghen/blink.cmp' },
+	{ src = 'https://github.com/saghen/blink.lib' },
+	{ src = 'https://github.com/rafamadriz/friendly-snippets' },
+	{ src = 'https://github.com/L3MON4D3/LuaSnip' },
+	{ src = 'https://github.com/neovim/nvim-lspconfig' }
+}
+
+--DAP Plugins
+vim.pack.add{
+	{ src = 'https://github.com/mfussenegger/nvim-dap' },
+	{ src = 'https://github.com/igorlfs/nvim-dap-view' },
+	{ src = 'https://github.com/theHamsta/nvim-dap-virtual-text' },
+	{ src = 'https://github.com/jay-babu/mason-nvim-dap.nvim' }
+}
+
+--Quality of Life
+vim.pack.add
+{
+	{ src = 'https://github.com/code-biscuits/nvim-biscuits' },
+	{ src = 'https://github.com/dstein64/vim-startuptime' }
+}
+
+--Rice (make things look pretty!!!!)
+vim.pack.add{
+	{ src = 'https://github.com/nvimdev/dashboard-nvim' },
+	{ src = 'https://github.com/dstein64/vim-startuptime' },
+	{ src = 'https://github.com/mikesmithgh/borderline.nvim' },
+	{ src = 'https://github.com/sphamba/smear-cursor.nvim' },
+	{ src = 'https://github.com/xzbdmw/colorful-menu.nvim' }
+
 }
 
 require('requirements')
-
-vim.opt.completeopt = { "menuone", "noselect", "popup" }
-vim.api.nvim_create_autocmd('LspAttach', { 
-	group = vim.api.nvim_create_augroup('my.lsp', {}),
-	callback = function(ev)
-	local client = assert(vim.lsp.get_client_by_id(ev.data.client_id))
-	vim.lsp.completion.enable(true, client.id, ev.buf, {autotrigger = true})
-end
-})
-
---Commandsthat ensures neovim stays within industry standards
-vim.cmd('set shiftwidth=4')
-vim.cmd('set tabstop=4')
+require('properties')
