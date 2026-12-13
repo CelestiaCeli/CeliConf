@@ -35,7 +35,9 @@ require('orgmode').setup({
   org_agenda_files = '~/orgfiles/**/*',
   org_default_notes_file = '~/orgfiles/refile.org',
 })
-
+    require("org-roam").setup({
+      directory = "~/orgfiles",
+    })
 require("blink.cmp").setup({
 	signature = {
 		enabled = true
@@ -65,8 +67,16 @@ require("blink.cmp").setup({
 
 	sources = {
   providers = {
+	      per_filetype = {
+      org = {'orgmode'}
+    },
     snippets = {
       opts = {
+		orgmode = {
+        name = 'Orgmode',
+        module = 'orgmode.org.autocompletion.blink',
+        fallbacks = { 'buffer' },
+      },
         friendly_snippets = true, -- default
 
         -- see the list of frameworks in: https://github.com/rafamadriz/friendly-snippets/tree/main/snippets/frameworks
