@@ -27,7 +27,9 @@ vim.pack.add
 	{ src = 'https://github.com/nvim-orgmode/telescope-orgmode.nvim' },
 	{ src = 'https://github.com/mluders/comfy-line-numbers.nvim' },
 	{ src = 'https://github.com/chipsenkbeil/org-roam.nvim' },
-	{ src = 'https://github.com/seblyng/roslyn.nvim.git' }
+	{ src = 'https://github.com/seblyng/roslyn.nvim.git' },
+	{ src = 'https://github.com/mrcjkb/rustaceanvim.git' },
+	{ src = 'https://github.com/ray-x/go.nvim.git' }
 }
 
 ----Integrations

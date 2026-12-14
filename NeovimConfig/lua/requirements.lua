@@ -8,6 +8,7 @@ require('telescope').setup()
 require('nvim-biscuits').setup()
 require("luasnip.loaders.from_vscode").lazy_load()
 require('dap')
+require('go').setup()
 require('gitsigns').setup({
 	current_line_blame = true
 

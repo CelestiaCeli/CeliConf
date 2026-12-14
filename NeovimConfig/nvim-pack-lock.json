@@ -60,6 +60,10 @@
       "rev": "c0862d382a35b7b45757d8d151a6a634c09bf3ce",
       "src": "https://github.com/lewis6991/gitsigns.nvim.git"
     },
+    "go.nvim": {
+      "rev": "660ae9370831211a813cf1bc6022966281ad61fc",
+      "src": "https://github.com/ray-x/go.nvim.git"
+    },
     "lsp-setup.nvim": {
       "rev": "f3acd127ca0f6bf5516622aafd87de7290ca8159",
       "src": "https://github.com/junnplus/lsp-setup.nvim"
@@ -151,6 +155,10 @@
     "roslyn.nvim": {
       "rev": "b62d1a588765f0aa1b46ed260252c9e456408835",
       "src": "https://github.com/seblyng/roslyn.nvim"
+    },
+    "rustaceanvim": {
+      "rev": "34343f34d33f84bde42be24415f43f872a2b371b",
+      "src": "https://github.com/mrcjkb/rustaceanvim.git"
     },
     "smear-cursor.nvim": {
       "rev": "9e9378d6ee34bb3782e0e8c63d9ec8ca618b479b",
